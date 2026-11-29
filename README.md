@@ -90,7 +90,7 @@ adb install LogicsuruWatch.apk
 2. Turn on **Notification Access** for LOGICSURU Watch in Android settings so notifications can reach the watch
 3. Turn on the watch and tap **Scan** in the app to connect
 
-## Or use the web configurator if dont want to install tha App:-
+## Or use the web configurator if you dont want to install tha App:-
 
 You can use the Android app above, or the web version (Android Chrome):
 
@@ -98,7 +98,7 @@ https://logicsuruwatch.vercel.app/
 
 ### Battery Life
 
-Approximately **8–10 hours** under normal usage. Actual battery life varies depending on screen brightness, connectivity, and feature usage.
+Approximately 24 hrs. Actual battery life varies depending on screen brightness, connectivity, and feature usage.
 
 ### Project Overview
 
